@@ -1,0 +1,22 @@
+{
+  "RELEASES.md": {
+    "success": true,
+    "count": 2
+  },
+  "README.md": {
+    "success": true,
+    "count": 2
+  },
+  "LICENSE.md": {
+    "success": true,
+    "count": 2
+  },
+  "zoelle-egner.md": {
+    "success": true,
+    "count": 2
+  },
+  "zevi-arnovitz.md": {
+    "success": true,
+    "count": 2
+  }
+}
