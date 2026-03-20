@@ -5,8 +5,9 @@ created: 2026-03-18
 topics:
   - "[[ai-adoption]]"
   - "[[innovation]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # ai adoption succeeds through bottom-up empowerment
 
 While leadership sets the expectation and provides the resources, transformative AI use cases almost always emerge bottom-up from employees solving their own daily problems. 
@@ -23,3 +24,7 @@ Relevant Notes:
 
 Topics:
 - [[innovation-map]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

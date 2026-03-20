@@ -3,8 +3,9 @@ description: "A product manager's value comes from pushing the team's thinking, 
 type: insight
 created: 2026-03-18
 topics: ["[[product management]]", "[[decision making]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # product managers must provide novel insights while remaining ready to change their point of view based on new information
 
 Product managers are not simply project coordinators; their teams look to them for new ideas, novel insights, and to push the collective thinking forward. This requires having a strong point of view on the product's direction and strategy. 
@@ -35,3 +36,7 @@ Related Insights:
 Topics:
 - [[product management]]
 - [[decision making]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

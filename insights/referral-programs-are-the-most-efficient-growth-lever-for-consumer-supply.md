@@ -6,8 +6,10 @@ topics:
   - "[[marketplaces]]"
   - "[[supply growth]]"
   - "[[referral programs]]"
+entities:
+  - "[[Airbnb]]"
+  - "[[Lenny Rachitsky]]"
 ---
-
 # referral programs are the most efficient growth lever for consumer supply
 
 For consumer marketplaces where supply growth relies heavily on word-of-mouth, an incentivized referral program is often the single most efficient and effective growth lever. At Airbnb, the host referral program cost-efficiently drove both the largest share of attributable supply and the highest quality supply. The financial incentive acts as the necessary fuel that pushes existing, satisfied users over the edge to actively recruit their friends and network. Because referred users come pre-vetted by existing successful suppliers, they tend to be of higher quality and activate more reliably.
@@ -32,3 +34,8 @@ Topics:
 - [[marketplaces]]
 - [[supply growth]]
 - [[referral programs]]
+
+
+Entities:
+- [[Airbnb]]
+- [[Lenny Rachitsky]]

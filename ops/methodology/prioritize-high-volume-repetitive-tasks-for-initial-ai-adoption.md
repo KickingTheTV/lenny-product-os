@@ -5,8 +5,9 @@ created: 2026-03-18
 topics:
   - "[[ai-adoption]]"
   - "[[process-optimization]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # prioritize high-volume repetitive tasks for initial ai adoption
 
 Most companies fail at AI adoption because they try to boil the ocean, attempting to implement AI across all departments and complex workflows simultaneously. Instead, the most successful initial strategy is to focus on streamlining high-volume, repetitive tasks that consume the most employee time.
@@ -23,3 +24,7 @@ Relevant Notes:
 
 Topics:
 - [[ai-adoption-map]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

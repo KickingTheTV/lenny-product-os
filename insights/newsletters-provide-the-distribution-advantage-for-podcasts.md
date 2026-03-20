@@ -6,8 +6,9 @@ topics:
   - "[[podcasting]]"
   - "[[newsletters]]"
   - "[[distribution]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # newsletters provide the distribution advantage for podcasts
 
 There is a counterintuitive dynamic between newsletters and podcasts: a podcast often takes less work to produce (3-5 hours per episode) and can generate more revenue than a deeply researched newsletter post (10-30 hours). However, very few podcasts have the luxury of breaking through the noise on their own. A massive, established newsletter provides the critical distribution advantage needed to promote the podcast and build its initial audience. Therefore, the high-effort, lower-margin newsletter serves as the necessary engine that makes the low-effort, higher-margin podcast successful.
@@ -24,3 +25,7 @@ Topics:
 - [[podcasting]]
 - [[newsletters]]
 - [[distribution]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

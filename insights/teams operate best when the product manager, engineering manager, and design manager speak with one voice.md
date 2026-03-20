@@ -3,8 +3,9 @@ description: "A tight leadership triad prevents confusion and ensures the team r
 type: insight
 created: 2026-03-18
 topics: ["[[leadership triad]]", "[[team alignment]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # teams operate best when the product manager, engineering manager, and design manager speak with one voice
 
 The core leadership of a product team typically consists of a product manager, an engineering manager, and a design manager. Because most of the team reports to the engineering and design managers, it is essential that these three leaders operate as a tightly aligned unit. 
@@ -26,3 +27,7 @@ Related Insights:
 Topics:
 - [[leadership triad]]
 - [[team alignment]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

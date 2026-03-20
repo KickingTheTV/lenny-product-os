@@ -6,8 +6,9 @@ topics:
   - "[[content strategy]]"
   - "[[scaling]]"
   - "[[editing]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # use guest posts to scale high-quality content production
 
 A single creator cannot generate 52 original, high-quality lessons a year indefinitely. To keep content fresh and scale production, use the platform to help the best product and growth minds in the world share their lessons. However, because most industry experts are not necessarily great writers, the creator must invest significant time (often 10+ hours) editing, refining, and tightening each guest author's post. By going through multiple iterations to meet a high quality bar, the resulting guest posts often become the most popular content, successfully scaling the publication's value without relying solely on the creator's original ideas.
@@ -24,3 +25,7 @@ Topics:
 - [[content strategy]]
 - [[scaling]]
 - [[editing]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

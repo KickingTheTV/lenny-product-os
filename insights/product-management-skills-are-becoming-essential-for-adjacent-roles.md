@@ -6,8 +6,9 @@ topics:
   - "[[product management]]"
   - "[[career growth]]"
   - "[[AI]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # product management skills are becoming essential for adjacent roles
 
 As technical execution becomes easier with the rise of AI engineers, the bottleneck in software development shifts from building to deciding what to build. Therefore, the skills that matter most are increasingly product management skills: figuring out what to build, prioritizing the highest-ROI opportunities among endless ideas, getting buy-in, clearly articulating requirements, and having the taste to know if what you've built is good. This means that founders, engineers, designers, and growth marketers must adopt these PM skills to drive adoption, growth, and retention effectively.
@@ -37,3 +38,7 @@ Topics:
 - [[product management]]
 - [[career growth]]
 - [[AI]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

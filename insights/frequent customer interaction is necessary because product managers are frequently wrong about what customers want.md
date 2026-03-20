@@ -3,8 +3,9 @@ description: "No matter how confident a product manager is, their assumptions mu
 type: insight
 created: 2026-03-18
 topics: ["[[customer research]]", "[[product management]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # frequent customer interaction is necessary because product managers are frequently wrong about what customers want
 
 It is a common trap for product managers to believe they fully understand their users' needs and pain points. However, no matter how confident they are, product managers are frequently wrong about what customers actually want. 
@@ -35,3 +36,7 @@ Related Insights:
 Topics:
 - [[customer research]]
 - [[product management]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

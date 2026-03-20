@@ -5,8 +5,9 @@ created: 2026-03-18
 topics:
   - "[[knowledge-sharing]]"
   - "[[ai-adoption]]"
+entities:
+  - "[[Slack]]"
 ---
-
 # turn ai enthusiasts into internal teachers
 
 Every company has early adopters who are already power users of AI tools. Instead of relying solely on top-down training, companies should turn these enthusiasts into internal teachers. 
@@ -23,3 +24,7 @@ Relevant Notes:
 
 Topics:
 - [[team-culture-map]]
+
+
+Entities:
+- [[Slack]]

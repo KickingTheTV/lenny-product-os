@@ -5,8 +5,9 @@ created: 2026-03-18
 topics:
   - "[[ai-product-management]]"
   - "[[evaluations]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # true ai adoption requires rigorous evaluation over shiny demos
 
 It is easy to build flashy AI demos that impress executives, but these often fail to translate into real adoption. True AI adoption occurs when teams shift their focus from shiny prototypes to rigorous data and evaluations. 
@@ -23,3 +24,7 @@ Relevant Notes:
 
 Topics:
 - [[ai-product-management-map]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

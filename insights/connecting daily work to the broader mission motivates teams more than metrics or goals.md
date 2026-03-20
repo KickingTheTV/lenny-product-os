@@ -3,8 +3,9 @@ description: "People are driven by purpose, so frequently reminding the team how
 type: insight
 created: 2026-03-18
 topics: ["[[team motivation]]", "[[product management]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # connecting daily work to the broader mission motivates teams more than metrics or goals
 
 While metrics and goals are necessary for tracking progress and defining success, they are rarely the primary source of motivation for a team. People do not typically come to work simply to pull levers or move numbers on a dashboard; they are driven by a sense of purpose and the desire to make a meaningful impact. 
@@ -35,3 +36,7 @@ Related Insights:
 Topics:
 - [[team motivation]]
 - [[product management]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

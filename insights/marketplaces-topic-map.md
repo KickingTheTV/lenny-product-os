@@ -2,8 +2,9 @@
 description: "A synthesis of insights, methodologies, and tensions related to building, scaling, and managing marketplaces."
 type: topic-map
 created: 2026-03-18
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # Marketplaces
 
 Marketplaces are complex businesses that require balancing supply and demand, overcoming the cold start problem, and building trust between strangers.
@@ -48,3 +49,7 @@ Related Insights:
 Topics:
 - [[growth]]
 - [[product management]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

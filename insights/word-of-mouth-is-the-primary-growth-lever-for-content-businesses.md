@@ -6,8 +6,10 @@ topics:
   - "[[growth]]"
   - "[[word of mouth]]"
   - "[[content strategy]]"
+entities:
+  - "[[Lenny Rachitsky]]"
+  - "[[Substack]]"
 ---
-
 # word of mouth is the primary growth lever for content businesses
 
 When attempting to scale a content business like a newsletter or podcast, traditional growth levers such as paid ads, SEO, referrals, and business development often fail to make a meaningful impact. The only reliable way to grow is through good old-fashioned word of mouth. Even platform-specific growth features, like Substack's Recommendations, fundamentally rely on other writers finding the content valuable enough to recommend to their own audiences. Because growth comes from publishing something valuable that people want to share with their friends and colleagues over and over, the core strategy must be to "be useful" rather than relying on growth hacks.
@@ -29,3 +31,8 @@ Topics:
 - [[growth]]
 - [[word of mouth]]
 - [[content strategy]]
+
+
+Entities:
+- [[Lenny Rachitsky]]
+- [[Substack]]

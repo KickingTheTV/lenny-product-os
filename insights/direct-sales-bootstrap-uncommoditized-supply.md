@@ -6,8 +6,9 @@ topics:
   - "[[marketplaces]]"
   - "[[supply growth]]"
   - "[[direct sales]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # direct sales bootstrap uncommoditized supply
 
 While operationally heavy, direct sales—calling, emailing, or going door-to-door—is one of the most effective ways to bootstrap a marketplace. This tactic is particularly powerful when the supply is un-commoditized, has a high lifetime value (LTV), and requires creating a new market behavior. By manually hand-holding early members and ensuring their success, a marketplace can seed the platform with the exact type of high-quality supply it wants. Furthermore, these early, manually onboarded suppliers often become highly loyal and are unlikely to switch to competitors because they feel they built the business alongside the founders.
@@ -32,3 +33,7 @@ Topics:
 - [[marketplaces]]
 - [[supply growth]]
 - [[direct sales]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

@@ -3,8 +3,9 @@ description: "The attitude, positivity, and energy a product manager brings to t
 type: insight
 created: 2026-03-18
 topics: ["[[team culture]]", "[[product management]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # the product manager is the de-facto leader whose energy and vibes trickle down throughout the team
 
 Even without formal authority, the product manager is often viewed as the de-facto leader of the product team. Because the team looks to them for direction and context, they also absorb the product manager's emotional state and attitude. 
@@ -35,3 +36,7 @@ Related Insights:
 Topics:
 - [[team culture]]
 - [[product management]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

@@ -3,8 +3,9 @@ description: "People judge the quality of a product manager's thinking by the cl
 type: insight
 created: 2026-03-18
 topics: ["[[product management]]", "[[communication]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # effective communication is the most fundamental product management skill
 
 The quality of a product manager's thinking is often judged by the clarity and conciseness of their documents, emails, presentations, and meetings. Because product managers rarely have direct authority over their teams, their primary mechanism for influence is communication. Therefore, effective communication is not just a soft skill, but the most fundamental competency required for the role. 
@@ -35,3 +36,7 @@ Related Insights:
 Topics:
 - [[product management]]
 - [[communication]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

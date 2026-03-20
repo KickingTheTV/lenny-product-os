@@ -5,8 +5,9 @@ created: 2026-03-18
 topics:
   - "[[ai-adoption]]"
   - "[[organizational-change]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # organizational change is the primary bottleneck for ai adoption
 
 While the technology behind AI is advancing rapidly, the actual bottleneck for adoption within companies is organizational change. Employees often struggle not because the tools are inadequate, but because they face vague AI mandates, procurement bottlenecks, and a lack of clear guidance on which high-impact use cases to focus on first. 
@@ -23,3 +24,7 @@ Relevant Notes:
 
 Topics:
 - [[ai-adoption-map]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

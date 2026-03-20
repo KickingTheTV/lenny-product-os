@@ -1,0 +1,30 @@
+#!/bin/bash
+cd /Users/bryanlee/Development/product-management-insights/insights
+
+# Connect 1: burnout autonomy
+sed -i '' "s/By becoming incredibly reliable, they build the trust necessary for management to leave them alone, giving them the structural autonomy needed to protect their energy./By becoming incredibly reliable, they build the trust necessary for management to leave them alone, giving them the structural autonomy needed to protect their energy (a testament to how [[the greatest gift a product manager can give their team is focus through ruthless prioritization|ruthless prioritization]] empowers individuals)./g" "burnout conquerors earn autonomy through consistent delivery rather than demanding trust upfront.md"
+
+# Connect 2: burnout organizational
+sed -i '' "s/They recognize that superficial company benefits like \"pizza Fridays\" or occasional mental health sessions are often band-aids covering deep organizational dysfunction/They recognize that superficial company benefits like \"pizza Fridays\" or occasional mental health sessions are often band-aids covering deep organizational dysfunction (especially when leadership fails to establish that [[the product manager is the de-facto leader whose energy and vibes trickle down throughout the team|positive energy must trickle down from the top]])/g" "burnout is an organizational problem rather than a personal failure.md"
+
+# Connect 3: consumer apps unscalable tactics
+sed -i '' "s/Most startups found success using just a single one of these highly manual strategies to get their initial flywheel spinning./Most startups found success using just a single one of these highly manual strategies to get their initial flywheel spinning (similar to how early B2B companies must learn to [[convert marketplace demand into supply|manually convert early demand into supply]])./g" "consumer apps acquire their first thousand users through highly manual unscalable tactics.md"
+
+# Connect 4: b2b startups wander
+sed -i '' "s/The process requires talking to dozens of customers and being willing to abandon initial ideas that look great on a whiteboard but lack true pain and pull in reality./The process requires talking to dozens of customers and being willing to abandon initial ideas that look great on a whiteboard but lack true pain and pull in reality (often demanding that founders [[publicly share when you change your point of view|publicly share when they change their point of view]] to maintain team alignment)./g" "most b2b startups wander for years before finding an idea with true market pull.md"
+
+# Connect 5: successful startup ideas
+sed -i '' "s/Finally, as Dylan Field emphasizes, the founder must be deeply \*\*excited\*\* about the space, because building a successful company takes years/Finally, as Dylan Field emphasizes, the founder must be deeply \*\*excited\*\* about the space, because building a successful company takes years (and requires that enthusiasm to be contagious, as [[the product manager is the de-facto leader whose energy and vibes trickle down throughout the team|the founder's energy trickles down to the team]])/g" "successful startup ideas solve problems that are important underserved and personally exciting.md"
+
+# Connect 6: optimizing existing features
+sed -i '' "s/Often, a feature is only 80% optimized; by fixing the final 20% of friction in a flow, you unlock the full value of the feature for the entire user base/Often, a feature is only 80% optimized; by fixing the final 20% of friction in a flow, you unlock the full value of the feature for the entire user base (which requires [[the greatest gift a product manager can give their team is focus through ruthless prioritization|ruthless prioritization]] to resist building new, shiny features)/g" "optimizing existing features drives significantly more growth than launching new ones.md"
+
+# Connect 7: ARIA framework
+sed -i '' "s/The ARIA framework (Analyze, Reduce, Introduce, Assist) provides a structured approach for product teams to identify high-leverage existing features/The ARIA framework (Analyze, Reduce, Introduce, Assist) provides a structured approach for product teams to identify high-leverage existing features (and should be embedded in strategy, much like the advice to [[include the team's mission in every strategy document and roadmap|include the team's mission in every roadmap]])/g" "the aria framework guides teams to analyze reduce introduce and assist to maximize feature adoption.md"
+
+# Connect 8: eigenvector centrality
+sed -i '' "s/By adding a professional athlete, an insurance executive, and a wellness writer to the cap table alongside traditional VCs, the founder gains access to a massive, diverse surface area of connections and expertise to solve the myriad of unpredictable problems a startup will face./By adding a professional athlete, an insurance executive, and a wellness writer to the cap table alongside traditional VCs, the founder gains access to a massive, diverse surface area of connections and expertise to solve the myriad of unpredictable problems a startup will face (proving that diverse networks, much like diverse product teams, [[teams operate best when the product manager, engineering manager, and design manager speak with one voice|operate best when different perspectives are aligned]])./g" "founders must optimize their investor network for eigenvector centrality to maximize diverse access.md"
+
+# Connect 9: investor requests
+sed -i '' "s/Asking for \"the names of the two best engineers you know\" reduces cognitive load and yields much higher response rates than asking \"do you know any good engineers?\"/Asking for \"the names of the two best engineers you know\" reduces cognitive load and yields much higher response rates than asking \"do you know any good engineers?\" (mirroring the clarity required when using tools like [[leverage the Minto Pyramid and SCR framework|the Minto Pyramid]])/g" "investor requests should be highly targeted time-bounded and extremely specific.md"
+

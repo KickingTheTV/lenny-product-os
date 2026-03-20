@@ -3,8 +3,9 @@ description: "Use structured communication frameworks to craft clearer, more per
 type: methodology
 created: 2026-03-18
 topics: ["[[communication]]", "[[frameworks]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # leverage the Minto Pyramid and SCR framework
 
 To improve the clarity and conciseness of communication, product managers should leverage established frameworks like the Minto Pyramid Principle and the Situation-Complication-Resolution (SCR) framework. 
@@ -15,3 +16,7 @@ The Minto Pyramid helps structure arguments by starting with the core answer or 
 
 Source:
 - [[14-habits-of-highly-effective-product-managers]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

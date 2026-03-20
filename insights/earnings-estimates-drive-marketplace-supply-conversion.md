@@ -6,8 +6,10 @@ topics:
   - "[[marketplaces]]"
   - "[[supply growth]]"
   - "[[conversion optimization]]"
+entities:
+  - "[[Airbnb]]"
+  - "[[Lenny Rachitsky]]"
 ---
-
 # earnings estimates drive marketplace supply conversion
 
 When convincing users to become "hosts" or suppliers on a marketplace, the most critical question they have is whether the effort is worth the financial return. At Airbnb, providing a realistic earnings estimate was an order of magnitude more effective than any other value proposition. Any time this estimate was hidden or obscured, supply growth dipped. Because the decision to join a marketplace as supply is fundamentally an economic one, clearly and realistically quantifying the potential income addresses the user's primary concern and significantly increases conversion rates.
@@ -32,3 +34,8 @@ Topics:
 - [[marketplaces]]
 - [[supply growth]]
 - [[conversion optimization]]
+
+
+Entities:
+- [[Airbnb]]
+- [[Lenny Rachitsky]]

@@ -3,8 +3,9 @@ description: "Because there are always more ideas than time, sequencing work and
 type: insight
 created: 2026-03-18
 topics: ["[[prioritization]]", "[[product management]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # the greatest gift a product manager can give their team is focus through ruthless prioritization
 
 In any product development environment, there will always be more ideas, requests, and opportunities than there is time to execute them. If a team tries to tackle everything at once, their efforts become diluted, leading to burnout and mediocre results. 
@@ -35,3 +36,7 @@ Related Insights:
 Topics:
 - [[prioritization]]
 - [[product management]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

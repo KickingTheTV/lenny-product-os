@@ -1,0 +1,643 @@
+# Lenny's Newsletter and Podcast Processing Tracker
+
+## Newsletters
+- [x] 1000000-taking-a-moment-to-celebrate-and-reflect-and-then-back-to-work.md
+- [x] 14-habits-of-highly-effective-product-managers.md
+- [x] 2020-year-in-review---issue-58.md
+- [x] 25-proven-tactics-to-accelerate-ai-adoption-at-your-company.md
+- [x] 28-ways-to-grow-supply-in-a-marketplace.md
+- [x] 500000-ten-lessons-learned-from-building-this-newsletter.md
+- [x] 60-ideas-to-boost-your-growth.md
+- [x] a-builders-guide-to-living-a-long-and-healthy-life.md
+- [x] a-comprehensive-survey-of-product-management.md
+- [x] a-founders-guide-to-community.md
+- [x] a-free-year-of-devin-the-worlds-most-advanced-autonomous-ai-software-engineer.md
+- [x] a-guide-for-finding-product-market-fit-in-b2b.md
+- [x] a-guide-to-ai-prototyping-for-product-managers.md
+- [x] a-holiday-gift-guide-for-tech-people-with-taste.md
+- [x] a-new-parent-gift-guide.md
+- [x] a-new-perk-for-annual-subscribers-a-free-year-of-some-of-the-worlds-most-beloved.md
+- [x] a-playbook-for-fundraising.md
+- [x] a-pms-guide-to-influence.md
+- [x] a-product-managers-guide-to-web3.md
+- [x] a-three-step-framework-for-solving-problems.md
+- [x] a-year-free-of-posthog-16500-value-the-all-in-one-analytics-experimentation-feat.md
+- [x] accelerating-growth-at-scale--phase-2-of-kickstarting-and-scaling-a-marketplace.md
+- [x] adding-a-work-trial-to-your-interview-process.md
+- [x] all-the-ways-to-grow-your-product.md
+- [x] an-ai-glossary.md
+- [x] announcing-the-greatest-product-bundle-ever-get-a-year-free-of-granola-notion-su.md
+- [x] announcing-the-lenny--friends-summit.md
+- [x] applications-now-open-for-my-live-course-product-management-fundamentals.md
+- [x] autonomy-vs-direction---issue-35.md
+- [x] become-a-more-technical-product-manager.md
+- [x] becoming-a-senior-product-manager.md
+- [x] beyond-vibe-checks-a-pms-complete-guide-to-evals.md
+- [x] breaking-into-growth.md
+- [x] build-your-personal-ai-copilot.md
+- [x] building-a-referrals-program.md
+- [x] building-eval-systems-that-improve-your-ai-product.md
+- [x] choosing-a-take-rate.md
+- [x] choosing-your-north-star-metric.md
+- [x] communicating-bad-news---issue-26-2.md
+- [x] communicating-bad-news---issue-26.md
+- [x] content-driven-growth.md
+- [x] counterintuitive-advice-for-building-ai-products.md
+- [x] defending-your-big-bets.md
+- [x] demand-driving-supply-the-little-understood-growth-loop-behind-a-surprising-numb.md
+- [x] differentiating-your-product.md
+- [x] ecosystem-is-the-next-big-growth-channel.md
+- [x] essential-reading-for-product-builders-part-1.md
+- [x] essential-reading-for-product-builders-part-2.md
+- [x] ethan-smith-the-power-of-internal-linking-for-seo.md
+- [x] evaluating-a-marketplace-business-idea---issue-31.md
+- [x] evaluating-a-marketplace-business-idea.md
+- [x] everyone-should-be-using-claude-code-more.md
+- [x] examples-and-templates-of-1-pagers-and-prds.md
+- [x] examples-of-great-job-postings.md
+- [x] finding-your-distribution-advantage.md
+- [x] first-principles-thinking.md
+- [x] five-habits-of-highly-annoying-product-managers.md
+- [x] five-principles-for-successfully-managing-managers.md
+- [x] five-proven-prompt-engineering-techniques-and-a-few-more-advanced-tactics.md
+- [x] five-steps-to-starting-your-product-led-growth-motion-part-2.md
+- [x] five-steps-to-starting-your-product-led-growth-motion.md
+- [x] flywheels-flywheels-flywheels.md
+- [x] fostering-a-culture-of-experimentation.md
+- [x] freemium-vs-trial.md
+- [x] general-management-functional-and-hybrid-models-which-org-design-works-best-for.md
+- [x] generating-buzz-2.md
+- [x] generating-buzz.md
+- [x] get-perplexity-pro-free-for-1-year.md
+- [x] getting-better-at-product-strategy.md
+- [x] getting-buy-in.md
+- [x] getting-more-technical.md
+- [x] growth-ideas.md
+- [x] growth-inflections.md
+- [x] gtm-motions-of-30-b2b-saas-companies.md
+- [x] healing-your-co-founder-relationship.md
+- [x] hiring-your-early-team.md
+- [x] how-a-traumatic-brain-injury-made-me-a-better-pm-and-person.md
+- [x] how-ai-will-impact-product-management.md
+- [x] how-behavioral-science-can-boost-your-conversion-rates.md
+- [x] how-close-is-ai-to-replacing-product-managers.md
+- [x] how-coda-builds-product.md
+- [x] how-duolingo-builds-product.md
+- [x] how-duolingo-reignited-user-growth.md
+- [x] how-figma-builds-product.md
+- [x] how-givedirectly-increased-donations-by-over-3-millionyear-through-experimentati.md
+- [x] how-gong-builds-product.md
+- [x] how-linear-builds-product.md
+- [x] how-long-it-takes-to-find-product-market-fit.md
+- [x] how-marketplaces-win.md
+- [x] how-miro-builds-product.md
+- [x] how-much-do-us-product-managers-really-make.md
+- [x] how-much-product-managers-make-in-the-us-europe-and-canada.md
+- [x] how-notion-builds-product.md
+- [x] how-people-discover-new-products.md
+- [x] how-perplexity-builds-product.md
+- [x] how-ramp-builds-product.md
+- [x] how-shopify-builds-product.md
+- [x] how-should-you-monetize-your-ai-features.md
+- [x] how-snowflake-builds-product.md
+- [x] how-tech-workers-really-feel-about-work-right-now.md
+- [x] how-techs-most-resilient-workers-handle-burnout.md
+- [x] how-the-biggest-consumer-apps-got-their-first-1000-users.md
+- [x] how-the-most-successful-b2b-startups-came-up-with-their-original-idea.md
+- [x] how-to-accelerate-growth-by-focusing-on-the-features-you-already-have.md
+- [x] how-to-activate-your-investor-network.md
+- [x] how-to-be-prepared-for-layoffs.md
+- [x] how-to-become-a-supermanager-with-ai.md
+- [x] how-to-build-a-killer-sales-pitch.md
+- [x] how-to-build-trust-in-a-marketplace.md
+- [x] how-to-build-your-pm-second-brain-with-chatgpt.md
+- [x] how-to-communicate-tradeoffs-so-leaders-will-listen.md
+- [x] how-to-create-an-exceptional-coverage-plan-for-your-parental-leave.md
+- [x] how-to-describe-your-business-as-an-equation.md
+- [x] how-to-determine-your-activation-metric.md
+- [x] how-to-develop-product-sense.md
+- [x] how-to-do-linear-regression-and-correlation-analysis.md
+- [x] how-to-find-and-win-your-first-10-b2b-customers.md
+- [x] how-to-find-the-perfect-name.md
+- [x] how-to-get-better-at-influence.md
+- [x] how-to-get-into-product-management.md
+- [x] how-to-get-promoted.md
+- [x] how-to-get-the-most-out-of-your-product-pass-part-1.md
+- [x] how-to-get-your-entire-team-prototyping-with-ai.md
+- [x] how-to-get-your-marketing-team-to-drive-more-impact.md
+- [x] how-to-hire-your-first-growth-team.md
+- [x] how-to-identify-your-ideal-customer-profile-icp.md
+- [x] how-to-increase-virality.md
+- [x] how-to-increase-your-products-retention.md
+- [x] how-to-increase-your-retention.md
+- [x] how-to-interview-product-managers.md
+- [x] how-to-kickstart-and-scale-a-consumer-business-step-2-identify-your-super-specif.md
+- [x] how-to-kickstart-and-scale-a-consumer-business-step-3-craft-your-pitch.md
+- [x] how-to-kickstart-and-scale-a-consumer-business-step-4-find-your-early-adopters-b.md
+- [x] how-to-kickstart-and-scale-a-consumer-business-step-5-retain-iterate-until-enoug.md
+- [x] how-to-kickstart-and-scale-a-consumer-business.md
+- [x] how-to-kickstart-and-scale-a-marketplace-business---part-2-cracking-the-chicken.md
+- [x] how-to-kickstart-and-scale-a-marketplace-business---part-3-cracking-the-chicken.md
+- [x] how-to-kickstart-and-scale-a-marketplace-business---part-4-cracking-the-chicken.md
+- [x] how-to-kickstart-and-scale-a-marketplace-business.md
+- [x] how-to-know-if-youre-doing-a-good-job-as-a-product-manager.md
+- [x] how-to-know-if-youre-supply-or-demand-constrained----phase-2-of-kickstarting-and.md
+- [x] how-to-know-if-youve-got-product-market-fit.md
+- [x] how-to-know-when-to-stop.md
+- [x] how-to-learn-the-most-about-a-candidate-from-a-single-interview-question.md
+- [x] how-to-make-an-impact-in-your-first-90-days.md
+- [x] how-to-measure-cohort-retention.md
+- [x] how-to-pass-any-first-round-interview-even-in-a-terrible-talent-market.md
+- [x] how-to-run-seo-experiments.md
+- [x] how-to-ship-like-a-startup.md
+- [x] how-to-spot-a-top-1-startup-early.md
+- [x] how-to-successfully-launch-on-product-hunt-when-its-right-for-your-startup.md
+- [x] how-to-use-chatgpt-in-your-pm-work.md
+- [x] how-to-use-perplexity-in-your-pm-work.md
+- [x] how-to-validate-your-b2b-startup-idea.md
+- [x] how-to-validate-your-startup-idea.md
+- [x] how-to-win-in-consumer-subscription.md
+- [x] how-todays-fastest-growing-b2b-businesses-found-their-first-ten-customers.md
+- [x] how-todays-fastest-growing-b2b-businesses-turned-their-early-users-into-paying-c.md
+- [x] how-todays-fastest-growing-b2b-startups-turned-their-early-users-into-paying-cus.md
+- [x] how-todays-top-consumer-brands-measure-marketings-impact.md
+- [ ] i-built-a-lenny-chatbot-using-gpt-3-heres-how-to-build-your-own.md
+- [ ] ideal-sprint-length-designer-vs-pm-roles-running-pm-team-meetings-running-post-m.md
+- [ ] in-defense-of-feature-team-product-managers.md
+- [ ] increasing-team-velocity.md
+- [ ] inspiration-for-the-year-ahead.md
+- [ ] introducing-core-4-the-best-way-to-measure-and-improve-your-product-velocity.md
+- [ ] introducing-drice-a-modern-prioritization-framework.md
+- [ ] introducing-the-foundation-sprint-from-the-creators-of-the-design-sprint.md
+- [ ] introducing-the-gain-framework-for-feedback-an-evidence-based-approach-to-giving.md
+- [ ] ive-launched-a-podcast.md
+- [ ] joining-as-the-first-product-manager.md
+- [ ] kickstarting-and-scaling-a-consumer-business-step-6-scale-build-your-growth-engi.md
+- [ ] kickstarting-supply-in-a-labor-marketplace.md
+- [ ] leading-a-pm-team-meeting---issue-19.md
+- [ ] leading-your-company-through-a-pandemic---issue-20.md
+- [ ] lennys-holiday-gift-guide.md
+- [ ] lennys-newsletter-holiday-gift-guide-2022.md
+- [ ] lennys-newsletter-holiday-gift-guide-2024.md
+- [ ] lennys-product-pass-20-free-premium-products-available-exclusively-for-paid-annu.md
+- [ ] lessons-from-140-angel-investments.md
+- [ ] lessons-from-going-freemium-a-decision-that-broke-our-business.md
+- [ ] lessons-learned-from-a-startup-that-didnt-make-it.md
+- [ ] lessons-on-building-a-viral-consumer-app-the-story-of-saturn.md
+- [ ] li-jin-launches-atelier-ventures-her-debut-fund-to-invest-in-the-passion-economy.md
+- [ ] magical-growth-loops.md
+- [ ] maintaining-quality--phase-2-of-kickstarting-and-scaling-a-marketplace-business.md
+- [ ] make-product-management-fun-again-with-ai-agents.md
+- [ ] managing-up.md
+- [ ] marketplace-city-expansion-strategy.md
+- [ ] meet-your-lennys-newsletter-fellows.md
+- [ ] mission--vision--strategy--goals--roadmap--task.md
+- [ ] moving-from-ic-product-manager-to-manager-of-product-managers.md
+- [ ] my-all-time-favorite-reads-on-product-growth-leadership-writing-investing-and-mu.md
+- [ ] my-favorite-decision-making-frameworks.md
+- [ ] my-favorite-pm-courses.md
+- [ ] my-favorite-pm-interview-questions.md
+- [ ] my-favorite-product-management-templates.md
+- [ ] my-podcast-tech-stack-workflows-and-lessons.md
+- [ ] navigating-your-early-career.md
+- [ ] new-data-on-the-product-job-market.md
+- [ ] on-asking-for-help-even-when-you-really-dont-want-to.md
+- [ ] on-being-funny-at-work.md
+- [ ] on-saying-no.md
+- [ ] on-taking-time-off.md
+- [ ] one-team-one-roadmap---issue-30.md
+- [ ] part-2-of-how-to-get-the-most-out-of-your-product-pass-and-welcome-stripe-atlas.md
+- [ ] part-2-time-management-techniques-that-actually-work.md
+- [ ] picking-a-wedge.md
+- [ ] positioning.md
+- [ ] preparing-for-a-pm-interview.md
+- [ ] pricing-your-saas-product.md
+- [ ] prioritizing-at-startups.md
+- [ ] prioritizing-conversion-opportunities.md
+- [ ] prioritizing.md
+- [ ] product-led-marketing.md
+- [ ] product-management-career-ladders.md
+- [ ] product-manager-is-an-unfair-role-so-work-unfairly.md
+- [ ] pulling-back-the-curtain-on-the-magic-of-y-combinator.md
+- [ ] raising-a-seed-round-101.md
+- [ ] reforge-applications-open-and-taking-a-sick-day.md
+- [ ] saying-no.md
+- [ ] scaling-your-b2b-growth-engine.md
+- [ ] seo-keywords-career-ladders-backlog-tools-copywriting-onlyfans-ama-with-pete-kaz.md
+- [ ] setting-goals---issue-23.md
+- [ ] setting-goals.md
+- [ ] should-i-become-a-product-manager.md
+- [ ] six-rules-of-hiring-for-growth.md
+- [ ] skills-pms-need-to-build.md
+- [ ] skipping-newsletter-today.md
+- [ ] startup-pm-vs-big-company-pm.md
+- [ ] startup-to-exit-lessons-from-a-first-time-founder.md
+- [ ] state-of-the-product-job-market-in-2025.md
+- [ ] state-of-the-product-job-market-part-2.md
+- [ ] strategy-and-tactics-for-increasing-conversion.md
+- [ ] strategy-blocks-an-operators-guide-to-product-strategy.md
+- [ ] summary-ai-and-product-management--marily-nika-meta-google.md
+- [ ] summary-april-dunford-on-product-positioning-segmentation-and-optimizing-your-sa.md
+- [ ] summary-lessons-from-working-with-600-yc-startups--gustaf-alströmer-y-combinator.md
+- [ ] summary-the-ultimate-guide-to-adding-a-plg-motion--hila-qu-reforge-gitlab.md
+- [ ] surviving-reorgs-tactically-and-emotionally---issue-32.md
+- [ ] taking-the-week-off--a-newsletter-cadence-update.md
+- [ ] taking-the-week-off-2.md
+- [ ] taking-the-week-off-3.md
+- [ ] taking-the-week-off-4.md
+- [ ] taking-the-week-off-5.md
+- [ ] taking-the-week-off-6.md
+- [ ] taking-the-week-off-7.md
+- [ ] taking-the-week-off-8.md
+- [ ] taking-the-week-off-9.md
+- [ ] taking-the-week-off-and-thank-you.md
+- [ ] taking-the-week-off.md
+- [ ] the-10-commandments-of-salary-negotiation.md
+- [ ] the-art-of-the-pivot-part-1-the-definitive-list-of-successful-pivots.md
+- [ ] the-art-of-the-pivot-part-2-how-why-and-when-to-pivot.md
+- [ ] the-atomic-network.md
+- [ ] the-best-of-2021.md
+- [ ] the-best-of-lennys-newsletter-2021.md
+- [ ] the-best-of-lennys-newsletter-2022.md
+- [ ] the-best-of-lennys-newsletter-2023.md
+- [ ] the-best-of-lennys-newsletter-2024-edition.md
+- [ ] the-definitive-guide-to-mastering-analytical-thinking-interviews.md
+- [ ] the-definitive-guide-to-mastering-product-sense-interviews.md
+- [ ] the-inside-story-of-facebook-marketplace.md
+- [ ] the-magic-loop.md
+- [ ] the-minto-pyramid-principle-and-the-scr-framework.md
+- [ ] the-most-common-pitfalls-of-new-product-managers.md
+- [ ] the-most-important-bottom-up-saas-metrics-to-track-and-how-to-best-visualize-the.md
+- [ ] the-most-important-bottom-up-saas-metrics-to-track.md
+- [ ] the-most-important-consumer-metrics-to-track.md
+- [ ] the-most-important-consumer-subscription-metrics-to-track.md
+- [ ] the-most-important-marketplace-metrics-to-track.md
+- [ ] the-pm--design-partnership.md
+- [ ] the-power-of-performance-reviews-use-this-system-to-become-a-better-manager.md
+- [ ] the-racecar-growth-framework-expanded-and-illustrated.md
+- [ ] the-secret-to-a-great-planning-process---lessons-from-airbnb-and-eventbrite.md
+- [ ] the-secret-to-duolingos-exponential-growth.md
+- [ ] the-subscription-value-loop-a-framework-for-growing-consumer-subscription-busine.md
+- [ ] the-top-5-things-pms-should-know-about-engineering.md
+- [ ] the-transition-layering-sales-onto-a-bottom-up-self-serve-product.md
+- [ ] the-ultimate-guide-to-negotiating-your-comp.md
+- [ ] the-ultimate-guide-to-willingness-to-pay.md
+- [ ] the-unconventional-palantir-principles-that-catalyzed-a-generation-of-startups.md
+- [ ] this-newsletter-is-growing-up.md
+- [ ] this-week-0-advice-on-growth-product-and-leadership.md
+- [ ] this-week-1-must-reads-on-growth-what-pms-should-focus-on-when-joining-a-new-tea.md
+- [ ] this-week-10-keeping-designers-and-engineers-excited-about-metrics--transitionin.md
+- [ ] this-week-11-what-should-new-pms-over-index-on-and-empowering-product-in-a-sales.md
+- [ ] this-week-12-expanding-your-business-internationally.md
+- [ ] this-week-13-balancing-outcome-thinking-with-design-and-technical-requirements.md
+- [ ] this-week-14-transitioning-from-startup-founder-to-product-manager.md
+- [ ] this-week-15-when-should-a-saas-startup-raise-money.md
+- [ ] this-week-2-tackling-the-chicken-and-egg-problem-building-a-growth-team-from-scr.md
+- [ ] this-week-3-finding-productmarket-fit-interviewing-for-a-director-of-pm-role-and.md
+- [ ] this-week-4-motivating-engineers-to-hit-deadlines-pm-career-ladders-and-aligning.md
+- [ ] this-week-5-overcoming-impostor-syndrome-introducing-growth-to-an-org-and-how-to.md
+- [ ] this-week-6-cultivating-good-relationships-with-distributed-co-workers-building.md
+- [ ] this-week-7-effectively-communicating-about-a-failure-to-execs-managing-founder.md
+- [ ] this-week-8-splitting-equity-with-late-joining-co-founders-favorite-roadmap-temp.md
+- [ ] this-week-9-breaking-into-growth-leading-with-influence-and-not-stepping-on-toes.md
+- [ ] three-myths-about-sabbatical-programs.md
+- [ ] time-management-techniques-that-actually-work.md
+- [ ] top-5-most-interesting-things-about-bookingcoms-early-growth-strategy---issue-46.md
+- [ ] top-angel-investors-in-the-us.md
+- [ ] turning-around-an-underperforming-team---issue-17.md
+- [ ] types-of-business-models.md
+- [ ] using-your-working-time-well---issue-22-2.md
+- [ ] using-your-working-time-well---issue-22.md
+- [ ] virality-is-a-myth-mostly.md
+- [ ] what-5-years-at-reddit-taught-us-about-building-for-a-highly-opinionated-user-ba.md
+- [ ] what-buddhism-taught-me-about-product-management.md
+- [ ] what-covid-taught-me-about-product-management.md
+- [ ] what-is-a-good-activation-rate.md
+- [ ] what-is-a-good-growth-rate.md
+- [ ] what-is-a-good-payback-period.md
+- [ ] what-is-good-free-to-paid-conversion.md
+- [ ] what-is-good-monthly-churn.md
+- [ ] what-is-good-retention.md
+- [ ] what-is-good-waitlist-conversion.md
+- [ ] what-is-product-management.md
+- [ ] what-it-feels-like-when-youve-found-product-market-fit.md
+- [ ] what-jury-duty-taught-me-about-product-management.md
+- [ ] what-people-are-vibe-coding-and-actually-using.md
+- [ ] what-seven-years-at-airbnb-taught-me-about-building-a-business.md
+- [ ] what-theyd-do-differently--kickstarting-and-scaling-a-marketplace-business.md
+- [ ] what-to-ask-your-users-about-product-market-fit.md
+- [ ] what-to-do-if-your-product-isnt-taking-off.md
+- [ ] what-working-at-figma-taught-me-about-customer-obsession.md
+- [ ] whats-in-your-software-stack---product-design-analytics-ds-research-and-more.md
+- [ ] whats-in-your-stack-the-state-of-tech-tools-in-2025.md
+- [ ] when-and-how-to-run-a-billboard-campaign.md
+- [ ] when-not-to-run-an-experiment---issue-54.md
+- [ ] when-they-hired-their-first-pm.md
+- [ ] when-to-hire-your-first-product-manager.md
+- [ ] when-to-sunset-a-feature.md
+- [ ] where-great-product-roadmap-ideas-come-from.md
+- [ ] which-companies-accelerate-pm-careers-most.md
+- [ ] which-companies-produce-the-best-product-managers.md
+- [ ] why-cash-is-king.md
+- [ ] why-marketplaces-fail.md
+- [ ] why-no-productivity-hack-will-solve-your-overwhelm.md
+- [ ] why-now-2.md
+- [ ] why-now.md
+- [ ] why-pms-are-best-positioned-to-thrive-in-an-ai-world.md
+- [ ] why-your-ai-product-needs-a-different-development-lifecycle.md
+- [ ] why-youre-so-angry-at-work-and-what-to-do-about-it.md
+- [ ] winning-at-early-stage-hiring.md
+- [ ] winning-at-seo.md
+- [ ] you-should-be-playing-with-gpts-at-work.md
+- [ ] your-startup-idea-probably-isnt-venture-scale.md
+
+## Podcasts
+- [ ] ada-chen-rekhi.md
+- [ ] adam-fishman.md
+- [ ] adam-grenier.md
+- [ ] adriel-frederick.md
+- [ ] aishwarya-naresh-reganti--kiriti-badam.md
+- [ ] albert-cheng.md
+- [ ] alex-hardimen.md
+- [ ] alex-komoroske.md
+- [ ] alexander-embiricos.md
+- [ ] alisa-cohn.md
+- [ ] ami-vora.md
+- [ ] amjad-masad.md
+- [ ] andrew-wilkinson.md
+- [ ] andy-johns.md
+- [ ] andy-raskin-.md
+- [ ] anneka-gupta.md
+- [ ] annie-duke.md
+- [ ] annie-pearl.md
+- [ ] anton-osika.md
+- [ ] anuj-rathi.md
+- [ ] aparna-chennapragada.md
+- [ ] april-dunford.md
+- [ ] archie-abrams.md
+- [ ] arielle-jackson.md
+- [ ] asha-sharma.md
+- [ ] austin-hay.md
+- [ ] ayo-omojola.md
+- [ ] bangaly-kaba.md
+- [ ] barbra-gago.md
+- [ ] ben-horowitz.md
+- [ ] ben-williams.md
+- [ ] benjamin-lauzier.md
+- [ ] benjamin-mann.md
+- [ ] bill-carr.md
+- [ ] bob-baxley.md
+- [ ] bob-moesta.md
+- [ ] boris-cherny.md
+- [ ] boz.md
+- [ ] brandon-chu.md
+- [ ] brendan-foody.md
+- [ ] bret-taylor.md
+- [ ] brian-balfour.md
+- [ ] brian-halligan.md
+- [ ] brian-tolkin.md
+- [ ] cam-adams.md
+- [ ] camille-fournier.md
+- [ ] camille-hearst.md
+- [ ] camille-ricketts.md
+- [ ] carilu-dietrich.md
+- [ ] carole-robin.md
+- [ ] casey-winters.md
+- [ ] chandra-janakiraman.md
+- [ ] chip-conley.md
+- [ ] chip-huyen.md
+- [ ] chris-hutchins.md
+- [ ] christian-idiodi.md
+- [ ] christina-wodtke.md
+- [ ] christine-itwaru.md
+- [ ] christopher-lochhead.md
+- [ ] christopher-miller.md
+- [ ] claire-butler.md
+- [ ] claire-hughes-johnson.md
+- [ ] claire-vo.md
+- [ ] crystal-w.md
+- [ ] dalton-caldwell.md
+- [ ] dan-hockenmaier.md
+- [ ] dan-shipper.md
+- [ ] daniel-lereya.md
+- [ ] david-placek.md
+- [ ] david-singleton.md
+- [ ] deb-liu.md
+- [ ] dhanji-r-prasanna.md
+- [ ] dharmesh-shah.md
+- [ ] dmitry-zlokazov.md
+- [ ] donna-lichaw.md
+- [ ] dr-becky-kennedy.md
+- [ ] dr-fei-fei-li.md
+- [ ] drew-houston.md
+- [ ] dylan-field.md
+- [ ] ebi-atawodi.md
+- [ ] edwin-chen.md
+- [ ] eeke-de-milliano.md
+- [ ] elena-verna-30.md
+- [ ] elena-verna-40.md
+- [ ] eli-schwartz.md
+- [ ] elizabeth-stone.md
+- [ ] emilie-gerber.md
+- [ ] emily-kramer.md
+- [ ] eoghan-mccabe.md
+- [ ] eoy-review.md
+- [ ] eric-ries.md
+- [ ] eric-simons.md
+- [ ] ethan-evans-20.md
+- [ ] ethan-smith.md
+- [ ] evan-lapointe.md
+- [ ] failure.md
+- [ ] fareed-mosavat.md
+- [ ] farhan-thawar.md
+- [ ] garrett-lord.md
+- [ ] gaurav-misra.md
+- [ ] geoff-charles.md
+- [ ] geoffrey-moore.md
+- [ ] gergely.md
+- [ ] gia-laudi.md
+- [ ] gibson-biddle.md
+- [ ] gina-gotthilf.md
+- [ ] gokul-rajaram.md
+- [ ] graham-weaver.md
+- [ ] grant-lee.md
+- [ ] guillermo-rauch.md
+- [ ] gustaf-alstromer.md
+- [ ] gustav-soderstrom.md
+- [ ] hamel-husain--shreya-shankar.md
+- [ ] hamilton-helmer.md
+- [ ] hari-srinivasan.md
+- [ ] heidi-helfand.md
+- [ ] hila-qu.md
+- [ ] hilary-gridley.md
+- [ ] howie-liu.md
+- [ ] ian-mcallister.md
+- [ ] inbal-s.md
+- [ ] interview-q-compilation.md
+- [ ] itamar-gilad.md
+- [ ] ivan-zhao.md
+- [ ] jackie-bavaro.md
+- [ ] jackson-shuttleworth.md
+- [ ] jag-duggal.md
+- [ ] jake-knapp--john-zeratsky.md
+- [ ] janna-bastow.md
+- [ ] jason-cohen.md
+- [ ] jason-droege.md
+- [ ] jason-feifer.md
+- [ ] jason-fried.md
+- [ ] jason-m-lemkin.md
+- [ ] jason-shah.md
+- [ ] jeanne-grosser.md
+- [ ] jeetu-patel.md
+- [ ] jeff-weinstein.md
+- [ ] jeffrey-pfeffer.md
+- [ ] jen-abel.md
+- [ ] jenny-wen.md
+- [ ] jeremy-henrickson.md
+- [ ] jerry-colonna.md
+- [ ] jess-lachs.md
+- [ ] jessica-hische.md
+- [ ] jessica-livingston.md
+- [ ] jiaona-zhang.md
+- [ ] joe-hudson.md
+- [ ] john-cutler.md
+- [ ] john-mark-nickels.md
+- [ ] jonathan-becker.md
+- [ ] jonathan-lowenhar.md
+- [ ] jonny-miller.md
+- [ ] josh-miller.md
+- [ ] judd-antin.md
+- [ ] jules-walter.md
+- [ ] julia-schottenstein.md
+- [ ] julian-shapiro.md
+- [ ] julie-zhuo.md
+- [ ] karina-nguyen.md
+- [ ] karri-saarinen.md
+- [ ] katie-dill.md
+- [ ] kayvon-beykpour.md
+- [ ] keith-coleman--jay-baxter.md
+- [ ] keith-yandell.md
+- [ ] ken-norton.md
+- [ ] kenneth-berger.md
+- [ ] kevin-aluwi.md
+- [ ] kevin-weil.md
+- [ ] kevin-yien.md
+- [ ] kim-scott.md
+- [ ] kristen-berman.md
+- [ ] krithika-shankarraman.md
+- [ ] kunal-shah.md
+- [ ] lane-shackleton.md
+- [ ] laura-modi.md
+- [ ] laura-schaffer.md
+- [ ] lauren-ipsen.md
+- [ ] lauryn-isford.md
+- [ ] lazar-jovanovic.md
+- [ ] logan-kilpatrick.md
+- [ ] luc-levesque.md
+- [ ] lulu-cheng-meservey.md
+- [ ] madhavan-ramanujam.md
+- [ ] maggie-crowley.md
+- [ ] manik-gupta.md
+- [ ] marc-andreessen.md
+- [ ] marc-benioff.md
+- [ ] marily-nika.md
+- [ ] marty-cagan.md
+- [ ] matt-abrahams.md
+- [ ] matt-dixon.md
+- [ ] matt-lemay.md
+- [ ] matt-macinnis.md
+- [ ] matt-mochary.md
+- [ ] matt-mullenweg.md
+- [ ] matthew-dicks.md
+- [ ] maya-prohovnik.md
+- [ ] mayur-kamat.md
+- [ ] megan-cook.md
+- [ ] melanie-perkins.md
+- [ ] melissa-perri.md
+- [ ] melissa-tan.md
+- [ ] meltem-kuran.md
+- [ ] merci-grace.md
+- [ ] michael-truell.md
+- [ ] mihika-kapoor.md
+- [ ] mike-krieger.md
+- [ ] mike-maples-jr.md
+- [ ] molly-graham.md
+- [ ] nabeel-s-qureshi.md
+- [ ] nan-yu.md
+- [ ] nancy-duarte.md
+- [ ] naomi-gleit.md
+- [ ] naomi-ionita.md
+- [ ] nick-turley.md
+- [ ] nickey-skarstad.md
+- [ ] nicole-forsgren.md
+- [ ] nikhyl-singhal.md
+- [ ] nikita-bier.md
+- [ ] nikita-miller.md
+- [ ] nilan-peiris.md
+- [ ] nir-eyal.md
+- [ ] noah-weiss.md
+- [ ] noam-lovinsky.md
+- [ ] oji-udezue.md
+- [ ] paige-costello.md
+- [ ] patrick-campbell.md
+- [ ] paul-adams.md
+- [ ] paul-millerd.md
+- [ ] pete-kazanjy.md
+- [ ] peter-deng.md
+- [ ] petra-wille.md
+- [ ] phyl-terry.md
+- [ ] raaz-herzberg.md
+- [ ] rachel-lockett.md
+- [ ] rahul-vohra.md
+- [ ] ramesh-johari.md
+- [ ] ravi-mehta.md
+- [ ] ray-cao.md
+- [ ] richard-rumelt.md
+- [ ] robby-stein.md
+- [ ] roger-martin.md
+- [ ] ronny-kohavi.md
+- [ ] ryan-hoover.md
+- [ ] ryan-j-salva.md
+- [ ] ryan-singer.md
+- [ ] sachin-monga.md
+- [ ] sahil-mansuri.md
+- [ ] sam-lessin.md
+- [ ] sam-schillace.md
+- [ ] sanchan-saxena.md
+- [ ] sander-schulhoff.md
+- [ ] sarah-tavel.md
+- [ ] scott-belsky.md
+- [ ] scott-wu.md
+- [ ] sean-ellis.md
+- [ ] seth-godin.md
+- [ ] shaun-clowes.md
+- [ ] sherwin-wu-v2.md
+- [ ] shishir-mehrotra.md
+- [ ] shreyas-doshi-live.md
+- [ ] shreyas-doshi.md
+- [ ] shweta-shriva.md
+- [ ] sri-batchu.md
+- [ ] sriram-and-aarthi.md
+- [ ] stewart-butterfield.md
+- [ ] tamar-yehoshua.md
+- [ ] tanguy-crusson.md
+- [ ] teresa-torres.md
+- [ ] tim-holley.md
+- [ ] timothy-davis.md
+- [ ] tobi-lutke.md
+- [ ] todd-jackson.md
+- [ ] tom-conrad.md
+- [ ] tomer-cohen.md
+- [ ] tristan-de-montebello.md
+- [ ] upasna-gautam.md
+- [ ] uri-levine.md
+- [ ] varun-mohan.md
+- [ ] varun-parmar.md
+- [ ] vijay.md
+- [ ] vikrama-dhiman.md
+- [ ] wes-kao.md
+- [ ] will-larson.md
+- [ ] yuhki-yamashata.md
+- [ ] yuriy-timen.md
+- [ ] zevi-arnovitz.md
+- [ ] zoelle-egner.md

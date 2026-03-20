@@ -6,8 +6,9 @@ topics:
   - "[[content creation]]"
   - "[[stamina]]"
   - "[[creator economy]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # stamina matters more than virality in content creation
 
 In the content business, individual viral posts come and go, but true success is determined by how long a creator can stick with it. Writing one viral post is relatively easy compared to publishing a high-quality post every single week for five years. Therefore, creators must prioritize stamina over anything else. To maintain this stamina and play an "infinite game," creators should shift their focus from writing what they think will perform well to writing 100% about what they are genuinely curious and energized about. This intrinsic motivation is the only sustainable fuel for long-term consistency.
@@ -28,3 +29,7 @@ Topics:
 - [[content creation]]
 - [[stamina]]
 - [[creator economy]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

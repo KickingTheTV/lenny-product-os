@@ -5,8 +5,9 @@ created: 2026-03-18
 topics:
   - "[[ai-adoption]]"
   - "[[change-management]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # live demonstration is the strongest incentive for ai adoption
 
 AI can feel abstract or intimidating until its practical utility is witnessed firsthand. Seeing a colleague successfully save time with AI in real-time is a far stronger incentive to adopt the technology than any top-down mandate.
@@ -23,3 +24,7 @@ Relevant Notes:
 
 Topics:
 - [[change-management-map]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

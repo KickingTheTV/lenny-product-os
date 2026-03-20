@@ -3,8 +3,9 @@ description: "Because product managers achieve outcomes through others, their in
 type: insight
 created: 2026-03-18
 topics: ["[[PM performance evaluation]]", "[[product management]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # a product manager's success is measured primarily by the success of their team
 
 Unlike individual contributors whose success is measured by their direct output, a product manager's success is measured by the outcomes their team achieves. Because product managers rarely build the product themselves, their value lies in their ability to enable, guide, and unblock the engineers and designers who do. 
@@ -35,3 +36,7 @@ Related Insights:
 Topics:
 - [[PM performance evaluation]]
 - [[product management]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

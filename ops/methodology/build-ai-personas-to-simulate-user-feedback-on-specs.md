@@ -5,8 +5,9 @@ created: 2026-03-18
 topics:
   - "[[user-research]]"
   - "[[product-specs]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # build ai personas to simulate user feedback on specs
 
 Waiting for actual user research cycles can slow down product iteration significantly. To accelerate this, product teams can load user research context into AI personas so product managers can get instant, simulated feedback on product specs before building.
@@ -23,3 +24,7 @@ Relevant Notes:
 
 Topics:
 - [[product-discovery-map]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

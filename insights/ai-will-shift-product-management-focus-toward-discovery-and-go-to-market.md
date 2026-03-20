@@ -6,8 +6,9 @@ topics:
   - "[[product management]]"
   - "[[AI]]"
   - "[[go-to-market]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # ai will shift product management focus toward discovery and go-to-market
 
 In the age of AI, product teams are expected to shrink by 25% to 50%, primarily due to a reduced need for large numbers of engineers to execute technical tasks. As a result, product managers will have even more influence and leverage, overseeing a broader scope. However, because the mechanics of designing and building will be heavily augmented by AI, PMs will spend significantly less time on execution. Instead, their primary value will shift toward product discovery—figuring out exactly what to build—ensuring the quality and correctness of AI-assisted outputs, and driving go-to-market strategies to ensure adoption.
@@ -37,3 +38,7 @@ Topics:
 - [[product management]]
 - [[AI]]
 - [[go-to-market]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

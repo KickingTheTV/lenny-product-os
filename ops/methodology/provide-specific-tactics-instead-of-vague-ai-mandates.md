@@ -5,8 +5,9 @@ created: 2026-03-18
 topics:
   - "[[leadership]]"
   - "[[ai-adoption]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # provide specific tactics instead of vague ai mandates
 
 Executive mandates declaring a company "AI-first" often fail because employees do not know what that means for their day-to-day work. To drive actual adoption, leadership must provide specific tactics. 
@@ -23,3 +24,7 @@ Relevant Notes:
 
 Topics:
 - [[leadership-map]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

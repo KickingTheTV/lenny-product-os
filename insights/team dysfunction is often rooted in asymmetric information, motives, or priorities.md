@@ -3,8 +3,9 @@ description: "When teams are misaligned, it is rarely due to malice or incompete
 type: insight
 created: 2026-03-18
 topics: ["[[team alignment]]", "[[product management]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # team dysfunction is often rooted in asymmetric information, motives, or priorities
 
 When a team experiences dysfunction or friction, the root cause is often not malice or incompetence. Instead, it is usually because team members are operating with different information, optimizing for different motives, or working toward different priorities. 
@@ -36,3 +37,7 @@ Related Insights:
 Topics:
 - [[team alignment]]
 - [[product management]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

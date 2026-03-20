@@ -3,8 +3,9 @@ description: "Track delegated tasks and open threads to ensure nothing falls thr
 type: methodology
 created: 2026-03-18
 topics: ["[[productivity]]", "[[task management]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # keep a Waiting For list
 
 To build an aura of reliability and ensure that balls are rarely dropped, product managers should maintain a "Waiting For" list. This is a simple tracking mechanism for any task, decision, or deliverable that is currently blocked by someone else or delegated to another team member.
@@ -15,3 +16,7 @@ By regularly reviewing this list, PMs can follow up on open threads before they 
 
 Source:
 - [[14-habits-of-highly-effective-product-managers]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

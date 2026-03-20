@@ -5,8 +5,9 @@ created: 2026-03-18
 topics:
   - "[[ai-adoption]]"
   - "[[learning-and-development]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # provide dedicated time and budget for ai tinkering
 
 Mandating AI use without providing the resources to learn it creates friction. Employees consistently cite "no time" as the primary reason for not trying new AI tools. Therefore, companies must explicitly allocate protected time and learning budgets for experimentation.
@@ -23,3 +24,7 @@ Relevant Notes:
 
 Topics:
 - [[team-culture-map]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

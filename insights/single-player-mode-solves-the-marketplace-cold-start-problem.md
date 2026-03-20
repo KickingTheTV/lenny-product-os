@@ -6,8 +6,9 @@ topics:
   - "[[marketplaces]]"
   - "[[cold start problem]]"
   - "[[saas enabled marketplace]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # single-player mode solves the marketplace cold start problem
 
 One of the most effective strategies for overcoming the marketplace chicken-and-egg problem is to build a "single-player mode"—a software tool that provides immediate, standalone value to the supply side even when there is zero demand on the platform. For example, OpenTable initially sold reservation management software to restaurants. Once they acquired hundreds of restaurants in a city using the software for its standalone utility, they aggregated that supply to create a compelling value proposition for diners. Because supply is usually the constrained side of a marketplace, focusing single-player utility on suppliers is the most reliable way to bootstrap liquidity.
@@ -32,3 +33,7 @@ Topics:
 - [[marketplaces]]
 - [[cold start problem]]
 - [[saas enabled marketplace]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

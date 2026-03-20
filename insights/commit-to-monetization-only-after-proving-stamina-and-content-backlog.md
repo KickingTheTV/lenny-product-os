@@ -6,8 +6,9 @@ topics:
   - "[[monetization]]"
   - "[[content strategy]]"
   - "[[stamina]]"
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # commit to monetization only after proving stamina and content backlog
 
 Adding a paid plan to a newsletter or content business is not just a monetization tactic; it is a commitment to your audience to continue producing for at least another year (especially for annual subscriptions). Therefore, creators should wait to monetize until they have proven to themselves that they can sustain the effort. A good heuristic is to publish consistently for several months (e.g., 9 months or 36 posts) to verify that the work remains enjoyable, the audience finds it valuable, and there is still a robust backlog of ideas to explore. Only then is it safe to make the long-term commitment that a paid tier requires.
@@ -29,3 +30,7 @@ Topics:
 - [[monetization]]
 - [[content strategy]]
 - [[stamina]]
+
+
+Entities:
+- [[Lenny Rachitsky]]

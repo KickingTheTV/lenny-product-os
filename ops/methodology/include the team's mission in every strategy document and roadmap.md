@@ -3,8 +3,9 @@ description: "Constantly remind the team of the broader purpose by embedding the
 type: methodology
 created: 2026-03-18
 topics: ["[[team motivation]]", "[[documentation]]"]
+entities:
+  - "[[Lenny Rachitsky]]"
 ---
-
 # include the team's mission in every strategy document and roadmap
 
 To keep the team motivated and connected to the broader purpose of their work, product managers should make a habit of including the team's mission or vision statement at the top of every strategy document, PRD, and roadmap.
@@ -15,3 +16,7 @@ This simple practice ensures that the "why" is always front and center, framing 
 
 Source:
 - [[14-habits-of-highly-effective-product-managers]]
+
+
+Entities:
+- [[Lenny Rachitsky]]
